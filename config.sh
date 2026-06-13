@@ -6,7 +6,7 @@
 # tutorial/arena folder. Convert your Windows path to a WSL /mnt path, e.g.
 #   C:\Users\nmiln\ScreepsArena\tutorial-loop_and_import
 # becomes:
-DEST="/mnt/c/Users/nmiln/ScreepsArena/tutorial-loop_and_import"
+DEST="/mnt/c/Users/nmiln/ScreepsArena/tutorial-simple_move"
 
 # Cargo feature for the arena you're playing. Leave EMPTY for tutorials.
 # For the competitive arenas, set one of:
